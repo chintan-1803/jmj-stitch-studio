@@ -1,176 +1,205 @@
 [
   {
     "id": 1,
-    "title": "Creation 01",
+    "title": "Royal Blue and Green Border Blouse",
     "image": "assets/creations/creation-01.jpg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 1"
+    "alt": "Royal blue blouse with small gold motifs, square neckline and contrasting green woven sleeve borders by JMJ Stitch Studio, Adelaide",
+    "description": "Royal blue blouse with small gold motifs, square neckline and contrasting green woven sleeve borders."
   },
   {
     "id": 2,
-    "title": "Creation 02",
+    "title": "Ivory Woven Blouse",
     "image": "assets/creations/creation-02.jpg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 2"
+    "alt": "Ivory blouse with a square front neckline, rounded back and subtle woven sleeve borders by JMJ Stitch Studio, Adelaide",
+    "description": "Ivory blouse with a square front neckline, rounded back and subtle woven sleeve borders."
   },
   {
     "id": 3,
-    "title": "Creation 03",
+    "title": "Traditional Blouse Collection",
     "image": "assets/creations/creation-03.jpg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 3"
+    "alt": "Three blouse designs in royal blue, white with red embroidery and ivory, showing contrasting neckline and sleeve styles by JMJ Stitch Studio, Adelaide",
+    "description": "Three blouse designs in royal blue, white with red embroidery and ivory, showing contrasting neckline and sleeve styles."
   },
   {
     "id": 4,
-    "title": "Creation 04",
+    "title": "Teal and Gold Border Blouse",
     "image": "assets/creations/creation-04.jpg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 4"
+    "alt": "Teal blouse with square front neckline, rounded back and ornate gold-toned woven borders by JMJ Stitch Studio, Adelaide",
+    "description": "Teal blouse with square front neckline, rounded back and ornate gold-toned woven borders."
   },
   {
     "id": 5,
-    "title": "Creation 05",
+    "title": "Red and Gold Designer Blouse",
     "image": "assets/creations/creation-05.jpg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 5"
+    "alt": "Red patterned blouse with contrasting dark neckline trim, decorative sleeves and back tie by JMJ Stitch Studio, Adelaide",
+    "description": "Red patterned blouse with contrasting dark neckline trim, decorative sleeves and back tie."
   },
   {
     "id": 6,
-    "title": "Creation 06",
+    "title": "Dark Plum and Gold Blouse",
     "image": "assets/creations/creation-06.jpg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 6"
+    "alt": "Dark plum blouse with small decorative motifs, contrasting gold sleeves and back dori by JMJ Stitch Studio, Adelaide",
+    "description": "Dark plum blouse with small decorative motifs, contrasting gold sleeves and back dori."
   },
   {
     "id": 7,
-    "title": "Creation 07",
+    "title": "White and Red Embroidered Blouse",
     "image": "assets/creations/creation-07.jpg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 7"
+    "alt": "White blouse with square neckline and red decorative embroidery along the sleeve borders by JMJ Stitch Studio, Adelaide",
+    "description": "White blouse with square neckline and red decorative embroidery along the sleeve borders."
   },
   {
     "id": 8,
-    "title": "Creation 08",
+    "title": "Pink Halter-Neck Blouse",
     "image": "assets/creations/creation-08.jpg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 8"
+    "alt": "Pink patterned halter-neck blouse with open back and tie-up straps by JMJ Stitch Studio, Adelaide",
+    "description": "Pink patterned halter-neck blouse with open back and tie-up straps."
   },
   {
     "id": 9,
-    "title": "Creation 09",
+    "title": "Charcoal V-Neck Blouse",
     "image": "assets/creations/creation-09.jpg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 9"
+    "alt": "Charcoal blouse with V-shaped front neckline, sleeves and deep back with dori by JMJ Stitch Studio, Adelaide",
+    "description": "Charcoal blouse with V-shaped front neckline, sleeves and deep back with dori."
   },
   {
     "id": 10,
-    "title": "Creation 10",
+    "title": "Green and Gold Designer Blouse",
     "image": "assets/creations/creation-10.jpg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 10"
+    "alt": "Green patterned blouse with contrasting gold-toned sleeves and deep back with dori by JMJ Stitch Studio, Adelaide",
+    "description": "Green patterned blouse with contrasting gold-toned sleeves and deep back with dori."
   },
   {
     "id": 11,
-    "title": "Creation 11",
+    "title": "Classic Red Blouse",
     "image": "assets/creations/creation-11.jpg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 11"
+    "alt": "Red blouse with shaped front neckline, short sleeves and gold-toned piping by JMJ Stitch Studio, Adelaide",
+    "description": "Red blouse with shaped front neckline, short sleeves and gold-toned piping."
   },
   {
     "id": 12,
-    "title": "Creation 12",
+    "title": "Ivory Square-Neck Blouse",
     "image": "assets/creations/creation-12.jpg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 12"
+    "alt": "Ivory woven blouse with square front neckline and rounded back, shown from multiple angles by JMJ Stitch Studio, Adelaide",
+    "description": "Ivory woven blouse with square front neckline and rounded back, shown from multiple angles."
   },
   {
     "id": 13,
-    "title": "Creation 13",
+    "title": "Blue Patterned Designer Blouse",
     "image": "assets/creations/creation-13.jpg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 13"
+    "alt": "Blue patterned blouse with shaped front neckline, deep back and decorative woven sleeve borders by JMJ Stitch Studio, Adelaide",
+    "description": "Blue patterned blouse with shaped front neckline, deep back and decorative woven sleeve borders."
   },
   {
     "id": 14,
-    "title": "Creation 14",
+    "title": "Magenta and Gold Border Blouse",
     "image": "assets/creations/creation-14.jpg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 14"
+    "alt": "Bright magenta blouse with square neckline and gold-toned woven sleeve borders by JMJ Stitch Studio, Adelaide",
+    "description": "Bright magenta blouse with square neckline and gold-toned woven sleeve borders."
   },
   {
     "id": 15,
-    "title": "Creation 15",
+    "title": "Brown and Green Designer Blouse",
     "image": "assets/creations/creation-15.jpg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 15"
+    "alt": "Brown patterned blouse with contrasting green trim, decorative sleeves and deep rounded back by JMJ Stitch Studio, Adelaide",
+    "description": "Brown patterned blouse with contrasting green trim, decorative sleeves and deep rounded back."
   },
   {
     "id": 16,
-    "title": "Creation 16",
+    "title": "Royal Blue Floral Blouse",
     "image": "assets/creations/creation-16.png",
-    "alt": "Actual JMJ Stitch Studio blouse creation 16"
+    "alt": "Royal blue blouse with silver-toned floral motifs, square neckline and short sleeves by JMJ Stitch Studio, Adelaide",
+    "description": "Royal blue blouse with silver-toned floral motifs, square neckline and short sleeves."
   },
   {
     "id": 17,
-    "title": "Creation 17",
+    "title": "Black Striped Blouse with Maroon Borders",
     "image": "assets/creations/creation-17.jpeg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 17"
+    "alt": "Black blouse with fine horizontal stripes, V-neck and maroon and gold sleeve borders by JMJ Stitch Studio, Adelaide",
+    "description": "Black blouse with fine horizontal stripes, V-neck and maroon and gold sleeve borders."
   },
   {
     "id": 18,
-    "title": "Creation 18",
+    "title": "Maroon Sweetheart Neck Blouse",
     "image": "assets/creations/creation-18.jpeg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 18"
+    "alt": "Maroon blouse with sweetheart front neckline, patterned sleeves and deep back with dori by JMJ Stitch Studio, Adelaide",
+    "description": "Maroon blouse with sweetheart front neckline, patterned sleeves and deep back with dori."
   },
   {
     "id": 19,
-    "title": "Creation 19",
+    "title": "Mauve Floral Embroidered Blouse",
     "image": "assets/creations/creation-19.jpeg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 19"
+    "alt": "Mauve blouse with gold-toned floral embroidery, rounded front neckline and back dori by JMJ Stitch Studio, Adelaide",
+    "description": "Mauve blouse with gold-toned floral embroidery, rounded front neckline and back dori."
   },
   {
     "id": 20,
-    "title": "Creation 20",
+    "title": "Red V-Neck Blouse",
     "image": "assets/creations/creation-20.jpeg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 20"
+    "alt": "Red blouse with V-shaped front neckline, decorative sleeve borders and deep back with dori by JMJ Stitch Studio, Adelaide",
+    "description": "Red blouse with V-shaped front neckline, decorative sleeve borders and deep back with dori."
   },
   {
     "id": 21,
-    "title": "Creation 21",
+    "title": "Teal Blue Floral Brocade Blouse",
     "image": "assets/creations/creation-21.jpeg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 21"
+    "alt": "Teal blue blouse with metallic floral brocade, shaped front neckline, deep U-back and decorative sleeve accents by JMJ Stitch Studio, Adelaide",
+    "description": "Teal blue blouse with metallic floral brocade, shaped front neckline, deep U-back and decorative sleeve accents."
   },
   {
     "id": 22,
-    "title": "Creation 22",
+    "title": "Plum Mirror Work Padded Blouse",
     "image": "assets/creations/creation-22.jpeg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 22"
+    "alt": "Plum padded blouse with mirror work neckline and sleeves, green piping, deep V-back and multicoloured woven border by JMJ Stitch Studio, Adelaide",
+    "description": "Plum padded blouse with mirror work neckline and sleeves, green piping, deep V-back and multicoloured woven border."
   },
   {
     "id": 23,
-    "title": "Creation 23",
+    "title": "Royal Purple Embroidered Velvet Padded Blouse",
     "image": "assets/creations/creation-23.jpeg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 23"
+    "alt": "Purple velvet padded blouse with floral and paisley embroidery, gold piping, shaped square neckline and back dori with tassels by JMJ Stitch Studio, Adelaide",
+    "description": "Purple velvet padded blouse with floral and paisley embroidery, gold piping, shaped square neckline and back dori with tassels."
   },
   {
     "id": 24,
-    "title": "Creation 24",
+    "title": "Rust Red Sweetheart Neck Blouse with Waist Dori",
     "image": "assets/creations/creation-24.jpeg",
-    "alt": "Actual JMJ Stitch Studio blouse creation 24"
+    "alt": "Rust red blouse with sweetheart neckline, gold piping, deep U-back, waist dori and 16-inch sleeves with decorative cuffs by JMJ Stitch Studio, Adelaide",
+    "description": "Rust red blouse with sweetheart neckline, gold piping, deep U-back, waist dori and 16-inch sleeves with decorative cuffs."
   },
   {
     "id": 25,
-    "title": "Creation 25",
+    "title": "Maroon Designer V-Back Blouse",
     "image": "assets/creations/creation-25.jpeg",
-    "alt": "Custom maroon saree blouse with traditional patterned V-back and 6-inch sleeves by JMJ Stitch Studio Adelaide"
+    "alt": "Maroon blouse with shaped V-front, deep V-back with multicoloured floral patterned trim and 6-inch sleeves by JMJ Stitch Studio, Adelaide",
+    "description": "Maroon blouse with shaped V-front, deep V-back with multicoloured floral patterned trim and 6-inch sleeves."
   },
   {
     "id": 26,
-    "title": "Creation 26",
+    "title": "Classic Black and Gold Border Blouse",
     "image": "assets/creations/creation-26.jpeg",
-    "alt": "Custom black saree blouse with golden borders and deep U-back neckline by JMJ Stitch Studio Adelaide"
+    "alt": "Black blouse with rounded front neckline, deep U-back with gold piping and geometric gold woven borders by JMJ Stitch Studio, Adelaide",
+    "description": "Black blouse with rounded front neckline, deep U-back with gold piping and geometric gold woven borders."
   },
   {
     "id": 27,
-    "title": "Creation 27",
+    "title": "Golden Embellished Full-Sleeve Blouse",
     "image": "assets/creations/creation-27.jpeg",
-    "alt": "Gold and black embellished designer blouse with 22-inch full sleeves and elegant bow-back design by JMJ Stitch Studio Adelaide"
+    "alt": "Gold and black embellished blouse with round neckline, 22-inch full sleeves and black bow-back detail by JMJ Stitch Studio, Adelaide",
+    "description": "Gold and black embellished blouse with round neckline, 22-inch full sleeves and black bow-back detail."
   },
   {
     "id": 28,
-    "title": "Creation 28",
+    "title": "Golden Designer Cut-Out Bow-Back Blouse",
     "image": "assets/creations/creation-28.jpeg",
-    "alt": "Back view of gold embellished designer blouse featuring full-length sleeves, cut-out back and black statement bow by JMJ Stitch Studio Adelaide"
+    "alt": "Back view of gold and black embellished full-sleeve blouse with cut-out back and large black bow by JMJ Stitch Studio, Adelaide",
+    "description": "Back view of gold and black embellished full-sleeve blouse with cut-out back and large black bow."
   },
   {
     "id": 29,
-    "title": "Creation 29",
+    "title": "Pastel Green Square-Neck Blouse",
     "image": "assets/creations/creation-29.jpeg",
-    "alt": "Custom pastel green saree blouse with square front neckline, deep U-back without dori and 11-inch sleeves with silver borders by JMJ Stitch Studio Adelaide"
+    "alt": "Pastel green blouse with square front neckline, deep U-back without dori and 11-inch sleeves with silver borders by JMJ Stitch Studio, Adelaide",
+    "description": "Pastel green blouse with square front neckline, deep U-back without dori and 11-inch sleeves with silver borders."
   }
 ]
