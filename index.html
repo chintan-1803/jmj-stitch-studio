@@ -2135,11 +2135,11 @@
 
             /* Creation popup enquiry button */
 
+
+
             .modal-caption-container {
                 display: flex;
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 8px;
+                align-items: center;
                 min-width: 0;
             }
 
@@ -2147,33 +2147,40 @@
                 display: inline-flex;
                 align-items: center;
                 justify-content: center;
-                background: var(--maroon);
-                color: #fff8ee;
-                border: 1px solid var(--maroon);
+                gap: 8px;
+                background: #e4bb7d;
+                color: #380e0c !important;
+                border: 1px solid #e4bb7d;
                 border-radius: 6px;
-                padding: 8px 16px;
+                padding: 10px 20px;
                 min-height: 44px;
                 box-sizing: border-box;
                 font-family: var(--font-ui);
                 font-size: 14px;
                 font-weight: 700;
-                text-decoration: none;
-                transition: background-color .2s ease;
+                text-decoration: none !important;
+                cursor: pointer;
+                margin-left: auto;
+                transition: background-color .2s ease, border-color .2s ease;
             }
 
                 #modalEnquiry:hover {
-                    background: #501915;
-                    border-color: #501915;
+                    background: #f2d39e;
+                    border-color: #f2d39e;
                 }
 
                 #modalEnquiry[hidden] {
-                    display: none;
+                    display: none !important;
                 }
 
+            /* Mobile */
             @media (max-width: 600px) {
                 #modalEnquiry {
+                    order: 3;
+                    flex: 1 0 100%;
+                    width: 100%;
+                    margin: 6px 0 0;
                     font-size: 13px;
-                    padding: 8px 12px;
                 }
             }
         }
@@ -2936,17 +2943,15 @@
 
                     <div class="modal-caption" id="modalCaption">
                     </div>
-
-                    <a id="modalEnquiry"
-                       class="gallery-enquiry"
-                       href="https://wa.me/61473945892"
-                       target="_blank"
-                       rel="noopener"
-                       hidden>
-                        Enquire about this design ↗
-                    </a>
-
                 </div>
+                <a id="modalEnquiry"
+                   class="gallery-enquiry"
+                   href="https://wa.me/61473945892"
+                   target="_blank"
+                   rel="noopener"
+                   hidden>
+                    Enquire about this design ↗
+                </a>
                 <div class="modal-actions">
                     <button aria-label="Previous image" class="modal-arrow" onclick="changeModal(-1)" type="button">
                         ‹
