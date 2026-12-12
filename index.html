@@ -292,14 +292,6 @@
                 cursor: pointer
             }
 
-            .gallery-item .caption {
-                padding: 12px 15px;
-                font-size: 13px;
-                color: var(--ink);
-                display: flex;
-                justify-content: space-between;
-                gap: 8px
-            }
 
         .hidden {
             display: none !important
@@ -1181,41 +1173,97 @@
             min-height: 44px
         }
 
-        .gallery-item .caption {
-            padding: 15px 17px 7px;
-            align-items: center
+
+        /* Creation cards: full-width title and balanced actions. */
+        #creationsGrid .gallery-item {
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+            container-type: inline-size;
         }
-
-            .gallery-item .caption span {
-                font-size: 18px;
-                font-weight: 700;
-                color: var(--maroon)
-            }
-
-            .gallery-item .caption .linkbutton {
-                font-size: 15px
-            }
-
-        .gallery-enquiry-wrap {
-            padding: 0 17px 17px !important
+        #creationsGrid .gallery-item .caption {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            gap: 12px;
+            padding: 14px 16px 16px;
         }
-
-        .gallery-enquiry {
+        #creationsGrid .creation-title {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 3em;
+            font-size: 17px;
+            font-weight: 700;
+            line-height: 1.5;
+            text-align: center;
+            color: var(--maroon);
+            overflow-wrap: anywhere;
+        }
+        #creationsGrid .creation-actions {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+            margin-top: auto;
+        }
+        #creationsGrid .creation-actions > * {
             display: inline-flex;
             align-items: center;
+            justify-content: center;
+            gap: 6px;
+            min-width: 0;
             min-height: 44px;
-            font-size: 16px !important;
+            box-sizing: border-box;
+            margin: 0;
+            padding: 9px 8px;
+            border-radius: 6px;
+            font-size: 14px;
             font-weight: 700;
-            color: #805326 !important;
+            line-height: 1.3;
+            text-align: center;
             text-decoration: none;
-            border-bottom: 1px solid #b78b57;
-            line-height: 1.4
+            cursor: pointer;
+            transition: background-color .2s ease, border-color .2s ease;
         }
-
-            .gallery-enquiry:hover {
-                color: var(--maroon) !important;
-                border-color: var(--maroon)
-            }
+        #creationsGrid .creation-actions .linkbutton {
+            background: transparent;
+            border: 1px solid #b69a70;
+            color: #7e542b;
+        }
+        #creationsGrid .creation-actions .linkbutton:hover {
+            background: #f0e4d2;
+            border-color: #7e542b;
+        }
+        #creationsGrid .creation-actions .gallery-enquiry {
+            background: var(--maroon);
+            border: 1px solid var(--maroon);
+            color: #fff8ee;
+        }
+        #creationsGrid .creation-actions .gallery-enquiry:hover {
+            background: #501915;
+            border-color: #501915;
+        }
+        #creationsGrid .creation-actions svg {
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
+        }
+        #creationsGrid .creation-actions > :focus-visible {
+            outline: 3px solid #d8b075;
+            outline-offset: 2px;
+        }
+        @media (max-width: 600px) {
+            #creationsGrid .gallery-item .caption { padding: 12px; gap: 10px; }
+            #creationsGrid .creation-title { font-size: 15px; }
+            #creationsGrid .creation-actions { gap: 8px; }
+            #creationsGrid .creation-actions > * { font-size: 13px; padding: 8px 6px; }
+        }
+        @container (max-width: 245px) {
+            #creationsGrid .creation-actions { grid-template-columns: 1fr; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            #creationsGrid .creation-actions > * { transition: none; }
+        }
 
         .review .linkbutton {
             font-size: 16px
@@ -1354,13 +1402,6 @@
                 padding: 22px
             }
 
-            .gallery-item .caption {
-                gap: 10px
-            }
-
-                .gallery-item .caption span {
-                    font-size: 18px
-                }
 
             .modal {
                 padding: 8px
@@ -3167,7 +3208,6 @@
                     seenIds.add(item.id);
                     return true;
                 });
-                validItems.sort((a, b) => b.id - a.id);
                 window.jmjCreations = validItems;
                 patterns = validItems.map(item => item.image);
                 if (!validItems.length) { message('New creations coming soon.'); return; }
@@ -3182,23 +3222,29 @@
                     image.alt = item.alt;
                     image.loading = 'lazy';
                     image.addEventListener('click', () => openModal('pattern', index));
-                    const caption = document.createElement('div'); caption.className = 'caption';
-                    const title = document.createElement('span'); title.textContent = item.title;
-                    const details = document.createElement('button'); details.type = 'button';
-                    details.className = 'linkbutton'; details.textContent = 'View details ↗';
+                    const caption = document.createElement('div');
+                    caption.className = 'caption';
+                    const title = document.createElement('span');
+                    title.className = 'creation-title';
+                    title.textContent = item.title;
+                    const actions = document.createElement('div');
+                    actions.className = 'creation-actions';
+                    const details = document.createElement('button');
+                    details.type = 'button';
+                    details.className = 'linkbutton';
+                    details.textContent = 'View details ↗';
+                    details.setAttribute('aria-label', 'View details of ' + item.title);
                     details.addEventListener('click', () => openModal('pattern', index));
-                    caption.append(title, details);
-                    const enquiryWrap = document.createElement('div');
-                    enquiryWrap.className = 'gallery-enquiry-wrap';
-                    enquiryWrap.style.cssText = 'padding:0 15px 14px;text-align:left';
                     const enquiry = document.createElement('a');
                     enquiry.className = 'gallery-enquiry';
                     enquiry.dataset.creation = String(item.id).padStart(2, '0');
                     enquiry.href = 'https://wa.me/61473945892';
                     enquiry.target = '_blank'; enquiry.rel = 'noopener';
-                    enquiry.textContent = 'Enquire about this design →';
-                    enquiryWrap.appendChild(enquiry);
-                    card.append(image, caption, enquiryWrap);
+                    enquiry.setAttribute('aria-label', 'Enquire about ' + item.title + ' on WhatsApp');
+                    enquiry.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-9 9 9 9 0 0 1-4.1-1L3 21l1.5-4.9A9 9 0 1 1 21 11.5Z"/><path d="M8 8c0 4 4 8 8 8l1-2-3-1-1 1c-2-1-3-2-4-4l1-1-1-3Z"/></svg> Enquire`;
+                    actions.append(details, enquiry);
+                    caption.append(title, actions);
+                    card.append(image, caption);
                     fragment.appendChild(card);
                 });
                 grid.replaceChildren(fragment);
