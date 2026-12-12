@@ -3167,6 +3167,7 @@
                     seenIds.add(item.id);
                     return true;
                 });
+                validItems.sort((a, b) => b.id - a.id);
                 window.jmjCreations = validItems;
                 patterns = validItems.map(item => item.image);
                 if (!validItems.length) { message('New creations coming soon.'); return; }
