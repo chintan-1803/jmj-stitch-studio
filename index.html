@@ -3128,7 +3128,7 @@
                 }
                 message.push('Could you please share the stitching details and pricing?');
                 window.open('https://wa.me/' + number + '?text=' + encodeURIComponent(message.join('\n\n')), '_blank', 'noopener,noreferrer');
-            });
+            }, true);
             window.openLinkedCreation = function () {
                 const match = /^#creation-(\d+)$/.exec(window.location.hash);
                 if (!match || !window.jmjCreations) return;
