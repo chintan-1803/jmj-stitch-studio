@@ -2131,6 +2131,51 @@
             nav .navlinks a.jmj-instagram-nav {
                 display: none !important;
             }
+
+
+            /* Creation popup enquiry button */
+
+            .modal-caption-container {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+                min-width: 0;
+            }
+
+            #modalEnquiry {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                background: var(--maroon);
+                color: #fff8ee;
+                border: 1px solid var(--maroon);
+                border-radius: 6px;
+                padding: 8px 16px;
+                min-height: 44px;
+                box-sizing: border-box;
+                font-family: var(--font-ui);
+                font-size: 14px;
+                font-weight: 700;
+                text-decoration: none;
+                transition: background-color .2s ease;
+            }
+
+                #modalEnquiry:hover {
+                    background: #501915;
+                    border-color: #501915;
+                }
+
+                #modalEnquiry[hidden] {
+                    display: none;
+                }
+
+            @media (max-width: 600px) {
+                #modalEnquiry {
+                    font-size: 13px;
+                    padding: 8px 12px;
+                }
+            }
         }
     </style>
 </head>
@@ -2887,7 +2932,20 @@
                 <img alt="Enlarged original image" id="modalImage" />
             </div>
             <div class="modal-bottom">
-                <div class="modal-caption" id="modalCaption">
+                <div class="modal-caption-container">
+
+                    <div class="modal-caption" id="modalCaption">
+                    </div>
+
+                    <a id="modalEnquiry"
+                       class="gallery-enquiry"
+                       href="https://wa.me/61473945892"
+                       target="_blank"
+                       rel="noopener"
+                       hidden>
+                        Enquire about this design ↗
+                    </a>
+
                 </div>
                 <div class="modal-actions">
                     <button aria-label="Previous image" class="modal-arrow" onclick="changeModal(-1)" type="button">
