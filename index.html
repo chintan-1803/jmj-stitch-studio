@@ -2874,7 +2874,7 @@
             document.getElementById('modalCategory').textContent = isPattern ? 'Our Creations' : 'Customer Love';
             const item = isPattern ? window.jmjCreations?.[modalIndex] : null;
             document.getElementById('modalTitle').textContent = isPattern ? (item?.title || 'Creation ' + (modalIndex + 1)) : 'Words from Our Customers';
-            document.getElementById('modalCaption').textContent = (isPattern ? 'Original stitched design' : 'Original customer feedback') + ' · ' + (modalIndex + 1) + ' / ' + images.length;
+            document.getElementById('modalCaption').textContent = (isPattern ? '' : 'Original customer feedback ·')  + (modalIndex + 1) + ' / ' + images.length;
         }
         function openModal(type, index) {
             if (!(type === 'pattern' ? patterns : feedback).length) return;
